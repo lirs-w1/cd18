@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="发现成都的城市地标、古迹与自然山水。">
+  <title>山水入蜀 — 成都景点</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="sights">
+  <!-- 全站统一页头 -->
+  <header class="site-header"><a class="brand" href="index.html" aria-label="成都：古韵与烟火共生首页"><span class="brand-mark"
+        aria-hidden="true">蓉</span><span class="brand-copy"><strong>成都：古韵与烟火共生</strong><small>CHENGDU · CULTURE &
+          JOURNEY</small></span></a><button class="menu-toggle" type="button" aria-label="打开导航"
+      aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="主导航"><a href="index.html">首页</a><a href="food.html">美食</a><a class="active"
+        href="sights.html">景点</a><a href="culture.html">文化</a><a href="travel.html">攻略</a></nav>
+  </header>
+  <main>
+    <section class="page-hero sights-hero">
+      <div class="page-hero-shade"></div>
+      <div class="page-hero-copy"><span class="eyebrow">LANDSCAPES · 山水人文</span>
+        <h1>看山看水，<br>也看千年成都</h1>
+        <p>从古堰青城，到街巷深处的悠然时光。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><span class="eyebrow">PLACES TO WANDER · 城市漫游</span>
+        <h2>把好风景，留给慢慢走的你</h2>
+        <p>收藏心仪地点，轻松安排你的下一站。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="筛选景点"><button class="filter-chip active" type="button"
+          data-filter="all">全部景点</button><button class="filter-chip" type="button"
+          data-filter="city">城市人文</button><button class="filter-chip" type="button" data-filter="nature">自然山水</button>
+      </div>
+      <div class="card-grid sights-grid">
+        <article class="place-card" data-category="city"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开宽窄巷子建筑图片"><img
+              src="./image/宽窄巷子.png"
+              alt="成都古街建筑与红墙"></a>
+          <div class="card-body"><span class="card-kicker">CITY WALK · 城市人文</span>
+            <h3>宽窄巷子</h3>
+            <p>青砖黛瓦与新式生活相遇，在老成都的巷陌里散步。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E5%AE%BD%E7%AA%84%E5%B7%B7%E5%AD%90&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 青羊区 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏宽窄巷子" aria-pressed="false" data-save="宽窄巷子">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="place-card" data-category="nature"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开青城山自然风景图片"><img
+              src="./image/青城山.png"
+              alt="山峦与云雾环绕的自然风景"></a>
+          <div class="card-body"><span class="card-kicker">NATURE · 自然山水</span>
+            <h3>青城山</h3>
+            <p>林木幽深，峰峦清秀，在山间呼吸一份难得的清静。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E9%9D%92%E5%9F%8E%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&amp;city=%E9%83%BD%E6%B1%9F%E5%A0%B0%E5%B8%82"
+              target="_blank" rel="noopener noreferrer">⌖ 都江堰市 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏青城山" aria-pressed="false" data-save="青城山">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="place-card" data-category="city"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开都江堰山水风景图片"><img
+              src="./image/都江堰.png"
+              alt="湖光山色中的水岸风景"></a>
+          <div class="card-body"><span class="card-kicker">WORLD HERITAGE · 古堰寻踪</span>
+            <h3>都江堰</h3>
+            <p>两千多年前的治水智慧，至今仍滋养着天府平原。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E9%83%BD%E6%B1%9F%E5%A0%B0%E6%99%AF%E5%8C%BA&amp;city=%E9%83%BD%E6%B1%9F%E5%A0%B0%E5%B8%82"
+              target="_blank" rel="noopener noreferrer">⌖ 都江堰市 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏都江堰" aria-pressed="false" data-save="都江堰">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="place-card" data-category="city"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开人民公园附近暮色图片"><img
+              src="./image/人民公园.png"
+              alt="傍晚城市上空的暮色"></a>
+          <div class="card-body"><span class="card-kicker">LOCAL LIFE · 闲适日常</span>
+            <h3>人民公园</h3>
+            <p>去鹤鸣茶社坐一坐，听竹椅轻响，体验成都人的慢生活。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 少城路 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏人民公园" aria-pressed="false" data-save="人民公园">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="place-card" data-category="city"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开成都博物馆城市建筑图片"><img
+              src="./image/成都博物馆.png"
+              alt="具有现代建筑美感的城市空间"></a>
+          <div class="card-body"><span class="card-kicker">ART & CULTURE · 城市新章</span>
+            <h3>成都博物馆</h3>
+            <p>从古蜀文明到城市记忆，收藏一座城市的时间切片。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 天府广场 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏成都博物馆" aria-pressed="false" data-save="成都博物馆">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="place-card" data-category="nature"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开西岭雪山森林风景图片"><img
+              src="./image/西岭雪山.png"
+              alt="山间森林步道"></a>
+          <div class="card-body"><span class="card-kicker">GREEN ESCAPE · 森林漫步</span>
+            <h3>西岭雪山</h3>
+            <p>远离城市喧嚣，在层林与雪色之间享受自然的辽阔。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E8%A5%BF%E5%B2%AD%E9%9B%AA%E5%B1%B1%E6%99%AF%E5%8C%BA&amp;city=%E6%88%90%E9%83%BD%E5%B8%82%E5%A4%A7%E9%82%91%E5%8E%BF"
+              target="_blank" rel="noopener noreferrer">⌖ 大邑县 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏西岭雪山" aria-pressed="false" data-save="西岭雪山">♡ <span>收藏</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" hidden>这个分类暂时没有景点。</p>
+    </section>
+  </main>
+  <!-- 全站统一页尾 -->
+  <footer class="site-footer"><a class="footer-brand" href="index.html">成都：古韵与烟火共生</a>
+    <p>循着蜀风雅韵，发现成都的万种风情。</p>
+    <nav aria-label="页尾导航"><a href="index.html">首页</a><a href="food.html">美食</a><a href="sights.html">景点</a><a
+        href="culture.html">文化</a><a href="travel.html">攻略</a></nav><small>© 2026 CHENGDU · CULTURE & JOURNEY</small>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="探索成都火锅、川菜与街巷小吃。">
+  <title>寻味蓉城 — 成都美食</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="food">
+  <!-- 全站统一页头 -->
+  <header class="site-header"><a class="brand" href="index.html" aria-label="成都：古韵与烟火共生首页"><span class="brand-mark"
+        aria-hidden="true">蓉</span><span class="brand-copy"><strong>成都：古韵与烟火共生</strong><small>CHENGDU · CULTURE &
+          JOURNEY</small></span></a><button class="menu-toggle" type="button" aria-label="打开导航"
+      aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="主导航"><a href="index.html">首页</a><a class="active" href="food.html">美食</a><a
+        href="sights.html">景点</a><a href="culture.html">文化</a><a href="travel.html">攻略</a></nav>
+  </header>
+  <main>
+    <section class="page-hero food-hero">
+      <div class="page-hero-shade"></div>
+      <div class="page-hero-copy"><span class="eyebrow">A TASTE OF CHENGDU · 川味寻踪</span>
+        <h1>热辣鲜香，<br>一口入蓉</h1>
+        <p>从滚烫的红油锅底，到巷口清甜的盖碗茶。</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-heading"><span class="eyebrow">LOCAL FLAVOURS · 地道风味</span>
+        <h2>成都的味道，值得慢慢品尝</h2>
+        <p>选择你喜欢的风味，开始今天的寻味之旅。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="筛选美食"><button class="filter-chip active" type="button"
+          data-filter="all">全部风味</button><button class="filter-chip" type="button"
+          data-filter="spicy">麻辣鲜香</button><button class="filter-chip" type="button"
+          data-filter="snack">街巷小吃</button><label class="search-box"><span>⌕</span><input type="search"
+            placeholder="搜索一道成都味道" aria-label="搜索美食"></label></div>
+      <div class="food-grid card-grid">
+        <article class="food-card" data-category="spicy" data-search="成都火锅 麻辣 鲜香"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开川味火锅图片"><img src="./image/火锅.png"
+              alt="热气腾腾的川味火锅"></a>
+          <div class="card-body"><span class="card-kicker">麻辣鲜香 · HOT POT</span>
+            <h3>成都火锅</h3>
+            <p>牛油翻滚，毛肚七上八下，是成都夜晚最热烈的开场。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E7%81%AB%E9%94%85%20%E7%8E%89%E6%9E%97%E8%A1%97%E5%8C%BA&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 玉林街区 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏成都火锅" aria-pressed="false" data-save="成都火锅">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="food-card" data-category="snack" data-search="担担面 街巷小吃 面食"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开担担面图片"><img src="./image/担担面.png"
+              alt="一碗香气浓郁的面食"></a>
+          <div class="card-body"><span class="card-kicker">街巷小吃 · NOODLES</span>
+            <h3>担担面</h3>
+            <p>细面裹着红亮酱汁，花生碎与芽菜添出鲜香层次。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E6%8B%85%E6%8B%85%E9%9D%A2%20%E5%A5%8E%E6%98%9F%E6%A5%BC%E8%A1%97&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 奎星楼街 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏担担面" aria-pressed="false" data-save="担担面">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="food-card" data-category="spicy" data-search="钟水饺 红油 小吃"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1565123409695-7b5ef63a2efb?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开钟水饺图片"><img src="./image/钟水饺.png" alt="红油风味饺子"></a>
+          <div class="card-body"><span class="card-kicker">麻辣鲜香 · DUMPLINGS</span>
+            <h3>钟水饺</h3>
+            <p>薄皮裹住鲜肉馅，淋上甜辣红油，滋味鲜明而醇厚。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E9%92%9F%E6%B0%B4%E9%A5%BA%20%E6%98%A5%E7%86%99%E8%B7%AF&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 春熙路 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏钟水饺" aria-pressed="false" data-save="钟水饺">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="food-card" data-category="snack" data-search="龙抄手 街巷小吃 红汤"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开龙抄手图片"><img src="./image/馄饨.png" alt="暖汤里的馄饨小吃"></a>
+          <div class="card-body"><span class="card-kicker">街巷小吃 · COMFORT FOOD</span>
+            <h3>龙抄手</h3>
+            <p>皮薄馅嫩，红油、清汤皆宜，一碗抚慰旅途的胃。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E9%BE%99%E6%8A%84%E6%89%8B%20%E6%98%A5%E7%86%99%E8%B7%AF&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 春熙路 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏龙抄手" aria-pressed="false" data-save="龙抄手">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="food-card" data-category="snack" data-search="糖油果子 甜食 糯米 小吃"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开糖油果子图片"><img src="./image/小吃.png"
+              alt="甜香可口的街头点心"></a>
+          <div class="card-body"><span class="card-kicker">街巷小吃 · SWEET TREAT</span>
+            <h3>糖油果子</h3>
+            <p>糯米团子炸至金黄，裹上芝麻糖衣，甜香酥糯。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E7%B3%96%E6%B2%B9%E6%9E%9C%E5%AD%90%20%E9%94%A6%E9%87%8C&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 锦里 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏糖油果子" aria-pressed="false" data-save="糖油果子">♡ <span>收藏</span></button>
+          </div>
+        </article>
+        <article class="food-card" data-category="spicy" data-search="麻婆豆腐 川菜 豆腐"><a class="card-image-link"
+            href="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+            target="_blank" rel="noopener noreferrer" aria-label="打开麻婆豆腐图片"><img
+              src="./image/麻婆豆腐.png"
+              alt="香辣热菜与川味调料"></a>
+          <div class="card-body"><span class="card-kicker">麻辣鲜香 · SICHUAN CUISINE</span>
+            <h3>麻婆豆腐</h3>
+            <p>麻、辣、烫、香、酥、嫩、鲜、活，尽在一勺之间。</p><a class="location-tag"
+              href="https://uri.amap.com/search?keyword=%E9%99%88%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90%20%E9%9D%92%E5%8D%8E%E8%B7%AF&amp;city=%E6%88%90%E9%83%BD"
+              target="_blank" rel="noopener noreferrer">⌖ 青华路 · 地图</a><button class="save-button" type="button"
+              aria-label="收藏麻婆豆腐" aria-pressed="false" data-save="麻婆豆腐">♡ <span>收藏</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" hidden>没有找到这道味道，换个关键词试试吧。</p>
+    </section>
+    <section class="quote-band">
+      <p>“食在中国，味在四川；到了成都，吃得安逸。”</p><span>— 一座城的日常滋味</span>
+    </section>
+  </main>
+  <!-- 全站统一页尾 -->
+  <footer class="site-footer"><a class="footer-brand" href="index.html">成都：古韵与烟火共生</a>
+    <p>循着蜀风雅韵，发现成都的万种风情。</p>
+    <nav aria-label="页尾导航"><a href="index.html">首页</a><a href="food.html">美食</a><a href="sights.html">景点</a><a
+        href="culture.html">文化</a><a href="travel.html">攻略</a></nav><small>© 2026 CHENGDU · CULTURE & JOURNEY</small>
+  </footer>
+</body>
+
+</html>
