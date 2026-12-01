@@ -192,4 +192,62 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     renderItinerary();
   }
+
+  // 我的页面读取本地收藏与行程，并允许直接移除。
+  const savedList = document.querySelector("#saved-list");
+  const planList = document.querySelector("#plan-list");
+  if (savedList && planList) {
+    let profileSaved = [];
+    let profilePlan = [];
+    try {
+      const storedSaved = JSON.parse(localStorage.getItem("chengdu-saved-items") || "[]");
+      if (Array.isArray(storedSaved)) profileSaved = storedSaved.filter((item) => typeof item === "string");
+      const storedPlan = JSON.parse(localStorage.getItem("chengdu-itinerary") || "[]");
+      if (Array.isArray(storedPlan)) profilePlan = storedPlan.filter((item) => typeof item === "string");
+    } catch (error) {
+      console.warn("无法读取我的蓉城数据。", error);
+    }
+
+    const renderProfileList = (list, items, emptyText, key) => {
+      list.replaceChildren();
+      document.querySelector(key === "chengdu-saved-items" ? "#saved-count" : "#plan-count").textContent = String(items.length);
+      if (!items.length) {
+        const empty = document.createElement("li");
+        empty.className = "profile-empty";
+        empty.textContent = emptyText;
+        list.append(empty);
+        return;
+      }
+      items.forEach((item) => {
+        const row = document.createElement("li");
+        const text = document.createElement("span");
+        text.textContent = item;
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "profile-remove";
+        remove.textContent = "移除";
+        remove.setAttribute("aria-label", `移除${item}`);
+        remove.addEventListener("click", () => {
+          const next = items.filter((entry) => entry !== item);
+          try {
+            localStorage.setItem(key, JSON.stringify(next));
+          } catch (error) {
+            console.error("更新我的蓉城数据失败。", error);
+          }
+          if (key === "chengdu-saved-items") {
+            profileSaved = next;
+            renderProfileList(savedList, profileSaved, "还没有收藏，去美食或景点看看吧。", "chengdu-saved-items");
+          } else {
+            profilePlan = next;
+            renderProfileList(planList, profilePlan, "行程还空着，先挑几项旅行灵感吧。", "chengdu-itinerary");
+          }
+        });
+        row.append(text, remove);
+        list.append(row);
+      });
+    };
+
+    renderProfileList(savedList, profileSaved, "还没有收藏，去美食或景点看看吧。", "chengdu-saved-items");
+    renderProfileList(planList, profilePlan, "行程还空着，先挑几项旅行灵感吧。", "chengdu-itinerary");
+  }
 });
